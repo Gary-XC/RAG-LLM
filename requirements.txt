@@ -1,0 +1,25 @@
+# 1. AI Fine-Tuning & Local Inference
+unsloth[colab-new] @ git+https://github.com/unslothai/unsloth.git
+torch>=2.4.0
+transformers
+trl
+peft
+accelerate
+bitsandbytes
+datasets
+vllm
+
+# 2. LLM Orchestration (Agent Logic)
+langchain
+langchain-community
+langchain-postgres
+
+# 3. Backend (API & Database Management)
+django
+djangorestframework
+psycopg2-binary
+
+numpy
+pandas
+streamlit
+requests

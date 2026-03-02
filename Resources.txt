@@ -1,0 +1,9 @@
+Initial Inspiration:
+https://machinelearningmastery.com/introduction-to-small-language-models-the-complete-guide-for-2026/
+
+TableRAG:
+https://arxiv.org/html/2506.10380v1
+
+QLoRA: 
+Efficient Fine tuning of Quantized LLMs is a method so that fine tuning LLMs will work on consumer level gpu's
+https://arxiv.org/pdf/2305.14314
